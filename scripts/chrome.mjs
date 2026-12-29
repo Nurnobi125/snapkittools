@@ -15,6 +15,7 @@ for (const f of (await readdir(path.join(root, 'data/i18n'))).filter((x) => x.en
   i18n[l.code] = l;
 }
 const CODES = ['en', ...Object.keys(i18n).sort()];
+const SWITCH_CODES = ['en', 'bn'];
 const NATIVE = { en: 'English', ...Object.fromEntries(Object.values(i18n).map((l) => [l.code, l.name])) };
 const esc = (s) => String(s).replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 
@@ -67,8 +68,8 @@ const T = {
     toPdf: '转为 PDF', fromPdf: '从 PDF 转换', imgFmt: '图像格式', site: 'SnapKit', privacy: '隐私政策', tag: '在浏览器中运行的免费工具。文件不会被上传。' }
 };
 const homeOf = (c) => (c === 'en' ? '/' : c === 'bn' ? '/index-bn.html' : `/${c}/`);
-const toolHref = (c, slug) => (c === 'en' ? `/tools/${slug}/` : `/${c}/tools/${slug}/`);
-const hubHref = (c) => (c === 'en' ? '/tools/' : `/${c}/tools/`);
+const toolHref = (c, slug) => `/tools/${slug}/`;
+const hubHref = (c) => '/tools/';
 
 function nameOf(c, slug) {
   const r = bySlug[slug]; if (!r) return slug;
@@ -102,7 +103,7 @@ export function navHtml(c, hrefFor) {
   for (const g of Object.values(groups)) g.sort((x, y) => rank(x) - rank(y));
   const allPanel = `<div class="sk-cols">${['pdf', 'image', 'text', 'calc'].map((g, i) => col(labels[i + 1], links(c, groups[g]))).join('')}</div><div class="sk-morebar"><a href="${hubHref(c)}">${esc(t.pages)} →</a><a href="/everyday-tools.html">${esc(t.everyday)} →</a></div>`;
   const allLabel = i18n[c]?.ui?.allTools || t.all;
-  const langItems = CODES.map((x) => `<a href="${(hrefFor && hrefFor(x)) || homeOf(x)}" hreflang="${x}" lang="${x}"${x === c ? ' aria-current="true"' : ''}>${esc(NATIVE[x])}</a>`).join('');
+  const langItems = SWITCH_CODES.map((x) => `<a href="${(hrefFor && hrefFor(x)) || homeOf(x)}" hreflang="${x}" lang="${x}"${x === c ? ' aria-current="true"' : ''}>${esc(NATIVE[x])}</a>`).join('');
   const langDd = `<details class="sk-lang sk-lang-header"><summary aria-label="${esc(t.lang || 'Language')}"><span aria-hidden="true">🌐</span> <span class="sk-lang-name">${esc(NATIVE[c] || NATIVE.en)}</span><i class="sk-chevron" aria-hidden="true"></i></summary><div class="sk-langlist">${langItems}</div></details>`;
   const mobileLang = `<div class="sk-mobile-lang"><b><span aria-hidden="true">🌐</span> ${esc(t.lang || 'Language')}</b><div class="sk-mobile-langlist">${langItems}</div></div>`;
   return `<!--sk-nav--><header class="sk-nav" id="sk-nav"><div class="sk-wrap" data-nosnippet><a class="sk-brand" href="${homeOf(c)}"><span class="sk-logo" aria-hidden="true">✳</span>snapkit</a>`
@@ -116,7 +117,7 @@ export function footerHtml(c, hrefFor) {
   const siteLinks = `<a href="${homeOf(c)}">${esc(ui?.footerHome || (c === 'bn' ? 'হোম' : 'Home'))}</a><a href="${hubHref(c)}">${esc(ui?.allTools || t.all)}</a>`
     + `<a href="/everyday-tools.html">${esc(t.everyday)}</a><a href="/applications.html">${esc(t.apps)}</a>`
     + `<a href="${t.priv}">${esc(ui?.footerPrivacy || t.privacy)}</a>`;
-  const langs = CODES.map((x) => `<a href="${(hrefFor && hrefFor(x)) || homeOf(x)}" hreflang="${x}" lang="${x}"${x === c ? ' aria-current="true"' : ''}>${esc(NATIVE[x])}</a>`).join('');
+  const langs = SWITCH_CODES.map((x) => `<a href="${(hrefFor && hrefFor(x)) || homeOf(x)}" hreflang="${x}" lang="${x}"${x === c ? ' aria-current="true"' : ''}>${esc(NATIVE[x])}</a>`).join('');
   const tag = ui?.privacy || t.tag;
   return `<!--sk-footer--><footer class="sk-footer"><div class="sk-wrap sk-fwrap"><div class="sk-fgrid">`
     + `${col('SnapKit', siteLinks)}${col(labels[1], links(c, FOOT.pdf))}${col(labels[2], links(c, FOOT.image))}${col(labels[3], links(c, FOOT.text))}`
@@ -146,6 +147,6 @@ export function injectChrome(html, hrefFor, pagePath = '/') {
   html = html.replace(/<link rel="stylesheet" href="[^"]*site-chrome\.css">/g, '').replace(/<script src="[^"]*site-chrome\.js" defer><\/script>/g, '');
   html = html.replace(/<script[^>]*bauval\.org[^>]*><\/script>/g, '');
   html = html.replace('</head>', `<link rel="stylesheet" href="${prefix}site-chrome.css"></head>`);
-  html = html.replace('</body>', `<script src="${prefix}site-chrome.js" defer></script><script data-cfasync="false" src="https://bauval.org/14/c7078b0a30080b7b92db240d40937212"></script></body>`);
+  html = html.replace('</body>', `<script src="${prefix}site-chrome.js" defer></script></body>`);
   return html;
 }

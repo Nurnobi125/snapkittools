@@ -14,9 +14,6 @@ if (parsed.protocol !== 'https:' || parsed.username || parsed.password || parsed
 }
 
 const langs = ['en'];
-for (const file of await readdir(path.join(root, 'data/i18n'))) {
-  if (file.endsWith('.json')) langs.push(file.slice(0, -5));
-}
 const decode = (s) => String(s || '')
   .replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>')
   .replace(/&quot;/g, '"').replace(/&#39;|&apos;/g, "'").replace(/&nbsp;/g, ' ')

@@ -49,4 +49,4 @@ async function updateFile(filePath, prefix) {
 }
 
 await updateFile(path.join(root, 'index.html'), 'tools/');
-await updateFile(path.join(root, 'index-bn.html'), 'bn/tools/');
+await updateFile(path.join(root, 'index-bn.html'), 'tools/');

@@ -15,11 +15,9 @@ const siteUrl = String(config.siteUrl || '').trim().replace(/\/$/, '');
 if (!/^https:\/\/[^/]+$/.test(siteUrl) || siteUrl.includes('YOUR-USERNAME')) throw new Error('site-config.json needs a valid https siteUrl');
 const today = new Date().toISOString().slice(0, 10);
 
-const i18nDir = path.join(root, 'data/i18n');
-const langCodes = (await readdir(i18nDir)).filter((f) => f.endsWith('.json')).map((f) => f.replace('.json', '')).sort();
-const nativeName = { en: 'English' };
-for (const c of langCodes) nativeName[c] = JSON.parse(await readFile(path.join(i18nDir, `${c}.json`), 'utf8')).name;
-const allCodes = ['en', ...langCodes];
+// Keep only real, curated languages active (en + bn root pages) to avoid thin duplicate i18n pages.
+const langCodes = ['bn'];
+const allCodes = ['en', 'bn'];
 
 const SKIP_DIRS = new Set(['snapkit-bangla-full-website-video-kit', 'node_modules', '.git', 'scripts', 'assets', 'data']);
 const LEGACY_DIRS = new Set(['image-to-pdf', 'svg-to-jpg', 'svg-to-pdf', 'svg-to-png']); // old root URLs; canonical already points to /tools/...
@@ -92,6 +90,7 @@ for (const pg of pages) {
     html = html.replace(/<nav class="langs"[\s\S]*?<\/nav>/g, ''); // language links now live in the shared footer
   }
   for (const re of STRIP) html = html.replace(re, '');
+  html = html.replace(/<script[^>]*bauval\.org[^>]*><\/script>/g, '');
   html = html.replace(/<!--langs-->[\s\S]*?<!--\/langs-->/g, '');
 
   const isNotFound = pg.p === '/404.html';

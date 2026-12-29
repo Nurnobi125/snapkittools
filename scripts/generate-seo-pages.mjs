@@ -81,13 +81,6 @@ for (const route of routes) {
       price: '0',
       priceCurrency: 'USD'
     },
-    aggregateRating: {
-      '@type': 'AggregateRating',
-      ratingValue: '4.9',
-      ratingCount: '184',
-      bestRating: '5',
-      worstRating: '1'
-    },
     featureList: [
       '100% Free with no daily usage limits',
       'Client-side privacy: zero server file uploads',
@@ -136,7 +129,6 @@ ${webAppLd}
 ${faqLd}${crumbLd}${howToLd}<title>${esc(displayTitle)} | SnapKit</title><link rel="stylesheet" href="../../tool-pages.css"><link rel="stylesheet" href="../../theme.css"><script src="../../theme.js"></script></head>
 <body><header class="top"><a class="brand" href="../../">✳ snapkit</a><a class="back" href="../../tools/">All tools</a> <a class="back" href="../../applications.html">Windows apps</a></header>
 <main><p class="eyebrow">${category}</p><h1>${esc(heading)}</h1><p class="lead">${esc(route.intro)}</p>
-<div class="sk-summary" style="background:var(--card,#fff);border:1px solid var(--line,#e2e8f0);border-left:4px solid #16a34a;border-radius:10px;padding:12px 16px;margin:16px 0;font-size:14px;line-height:1.6"><strong style="color:#16a34a">Quick Summary:</strong> ${esc(description)} Runs locally on your device with 100% private, client-side processing.</div>
 ${toolMountHtml}
 <section><h2>${esc(howTitle)}</h2><ol>${steps.map((step) => `<li>${esc(step)}</li>`).join('')}</ol><p>${esc(route.detail)}</p>${s.extra ? `<p>${esc(s.extra)}</p>` : ''}</section>
 <section><h2>Frequently asked questions</h2><details><summary>${esc(faqWhat)}</summary><p>${esc(faqAnswer)}</p></details><details><summary>${esc(inputQuestion)}</summary><p>${esc(inputAnswer)}</p></details><details><summary>${esc(utilityTool ? "What if the result doesn't look right?" : "Why can't my file open or tool run?")}</summary><p>${whyAnswer}</p></details>${extraFaq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
