@@ -120,6 +120,19 @@ for (const route of routes) {
     toolScriptHtml = '<script src="../../utility-tool.js" defer></script>';
   }
 
+  const guideSectionsHtml = (s.guides || []).map((g) => {
+    const paras = (Array.isArray(g.p) ? g.p : g.p ? [g.p] : []).map((text) => `<p>${esc(text)}</p>`).join('');
+    const list = g.list?.length ? `<ul>${g.list.map((item) => `<li>${esc(item)}</li>`).join('')}</ul>` : '';
+    const table = g.table?.headers?.length && g.table?.rows?.length
+      ? `<div class="guide-table-wrap"><table class="guide-table"><thead><tr>${g.table.headers.map((h) => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>${g.table.rows.map((row) => `<tr>${row.map((cell) => `<td>${esc(cell)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`
+      : '';
+    const note = g.note ? `<p class="guide-note">${esc(g.note)}</p>` : '';
+    return `<section><h2>${esc(g.h2)}</h2>${paras}${table}${list}${note}</section>`;
+  }).join('\n');
+  const bnBlockHtml = s.bnH && s.bnP
+    ? `<section class="bangla" lang="bn"><h2>${esc(s.bnH)}</h2><p>${esc(s.bnP)}</p></section>`
+    : '';
+
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="${esc(description)}"><meta name="theme-color" content="#f7f8f4">
@@ -131,7 +144,9 @@ ${faqLd}${crumbLd}${howToLd}<title>${esc(displayTitle)} | SnapKit</title><link r
 <main><p class="eyebrow">${category}</p><h1>${esc(heading)}</h1><p class="lead">${esc(route.intro)}</p>
 ${toolMountHtml}
 <section><h2>${esc(howTitle)}</h2><ol>${steps.map((step) => `<li>${esc(step)}</li>`).join('')}</ol><p>${esc(route.detail)}</p>${s.extra ? `<p>${esc(s.extra)}</p>` : ''}</section>
+${guideSectionsHtml}
 <section><h2>Frequently asked questions</h2><details><summary>${esc(faqWhat)}</summary><p>${esc(faqAnswer)}</p></details><details><summary>${esc(inputQuestion)}</summary><p>${esc(inputAnswer)}</p></details><details><summary>${esc(utilityTool ? "What if the result doesn't look right?" : "Why can't my file open or tool run?")}</summary><p>${whyAnswer}</p></details>${extraFaq.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</section>
+${bnBlockHtml}
 <nav class="related" aria-label="${relatedLabel}"><b>${relatedLabel}</b>${related.map((item) => `<a href="${link(item)}">${esc(item.heading || `${item.from} to ${item.to}`)}</a>`).join('')}</nav>
 </main><footer>© 2026 Rafix Technologies · SnapKit · <a href="../../privacy.html">Privacy</a> · <a href="../../">Home</a></footer>${toolScriptHtml}</body></html>`;
 

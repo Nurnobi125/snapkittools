@@ -25,4 +25,14 @@
 @media(max-width:720px){.pdf-image-layout{grid-template-columns:1fr}}
 .hidden{display:none!important}
 .util-card{background:var(--white);border:1px solid var(--line);border-radius:16px;padding:20px;margin:18px 0}
+.guide-table-wrap{overflow-x:auto;margin:16px 0;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.guide-table{width:100%;border-collapse:collapse;font-size:14px;text-align:left}
+.guide-table th,.guide-table td{padding:11px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.guide-table th{background:#f1f4ee;font-weight:750;color:var(--ink)}
+:root[data-theme="dark"] .guide-table th{background:#1b241d}
+.guide-table tr:last-child td{border-bottom:0}
+.guide-note{background:var(--white);border:1px solid var(--line);border-left:4px solid #688b39;border-radius:10px;padding:12px 15px;margin:16px 0;font-size:14px;color:var(--muted)}
+.bangla{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:18px 20px;margin:20px 0 36px;font-size:15px;color:var(--ink)}
+.bangla h2{font-size:19px;margin:0 0 8px}
+.bangla p{margin:0;color:var(--muted)}
 

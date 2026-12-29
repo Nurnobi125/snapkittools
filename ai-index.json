@@ -317,23 +317,27 @@
       "page_specific_questions": [
         [
           "How do I combine two PDFs into one?",
-          "Select both PDF files, check the order, then merge and download the combined file."
+          "Select both PDF files, confirm the displayed order, then click Merge PDFs and download the combined file."
         ],
         [
           "Can I add pages to an existing PDF?",
-          "Yes. Merge your existing PDF with a second PDF that has the pages you want to add. Use Extract PDF Pages afterwards if you need to remove some."
+          "Yes. Merge your original PDF with a second PDF containing the extra pages. Use Extract PDF Pages afterwards if you need to remove any pages."
         ],
         [
           "How do I merge a PDF and a JPG into one PDF?",
-          "Convert the JPG to a PDF with our Image to PDF tool, then select that PDF together with your other PDF here and merge them in the order you want."
+          "First convert the JPG using Image to PDF, then select that new PDF alongside your existing PDF here and merge them."
         ],
         [
           "Can I merge PDF files online for free without uploading them?",
-          "Yes. The files are merged in your browser and are not uploaded to SnapKit. There is no sign-up."
+          "Yes. Processing runs locally in your browser with no sign-up and no SnapKit server upload."
         ],
         [
-          "Can I split and merge PDF files online?",
-          "Yes. Use Split PDF to break a document into pages or parts, and this tool to merge PDFs again in a new order."
+          "Is there a strict file-count or daily limit?",
+          "SnapKit imposes no daily usage limit or paywall; practical limits depend only on your device memory and browser."
+        ],
+        [
+          "What about password-protected PDFs?",
+          "Encrypted PDFs must be unlocked first before merging."
         ]
       ],
       "related_tool_ids": [
@@ -476,15 +480,19 @@
       "page_specific_questions": [
         [
           "Can I put multiple images in one PDF?",
-          "Yes. Choose several images and each one is placed on its own page in the same PDF."
+          "Yes. Select multiple photos or screenshots together and each one becomes a separate page in the same PDF."
         ],
         [
           "Does it work for JPG and PNG?",
-          "Yes. JPG and PNG work, and other browser-readable image formats are rendered as PNG. You can also use our JPG to PDF or PNG to PDF pages."
+          "Yes. JPG and PNG are supported directly, and other browser-readable image formats are rendered via PNG."
         ],
         [
           "How do I convert a photo to PDF on my phone?",
-          "Open this page in your phone's browser, choose the photo from your gallery or camera, pick A4 or Letter and select Create PDF. The file is created on your device."
+          "Open this page in your phone browser, select photos from your gallery or camera, pick A4 or Letter, and tap Create PDF."
+        ],
+        [
+          "How do I make the resulting PDF smaller?",
+          "Compress the source images first with Image Compressor before creating the PDF, since PDF compression is not done separately here."
         ]
       ],
       "related_tool_ids": [
@@ -1976,11 +1984,19 @@
       "page_specific_questions": [
         [
           "What is OCR?",
-          "OCR stands for optical character recognition. It finds letters in an image and converts them to text you can edit and search."
+          "OCR (Optical Character Recognition) detects printed letters inside an image and turns them into editable, searchable text."
         ],
         [
           "Why is some of my text wrong?",
-          "OCR can misread blurry, small or decorative text, and handwriting is usually not recognized well. Use a sharp, high-resolution image and proofread the result."
+          "Blurry photos, small fonts, decorative lettering, tilted angles, shadows, and handwriting all cause OCR errors. Try a sharper, cropped image and proofread the output."
+        ],
+        [
+          "Can I save the extracted text as a Word document?",
+          "Yes. Click the Word (.docx) export option after extraction finishes—no server conversion needed."
+        ],
+        [
+          "Can this tool recognize Bangla text too?",
+          "Yes. Switch the language selector to Bangla (বাংলা) or English + Bangla, or use the dedicated Bangla OCR page."
         ]
       ],
       "privacy": "Images are processed in your browser and are not uploaded to SnapKit. The OCR engine downloads from a public CDN on first use.",
@@ -2130,11 +2146,23 @@
       "page_specific_questions": [
         [
           "How accurate is Bangla OCR?",
-          "It is less accurate than English OCR. Clean printed text works best, while small print, old books and handwriting often have mistakes."
+          "Accuracy is lower than English OCR because Bengali has complex conjuncts and vowel signs. Sharp printed text and clean screenshots work best; small print, old books, and handwriting frequently contain errors."
         ],
         [
           "Can it read Bangla and English together?",
-          "Yes. Choose English + Bangla for pages with both languages."
+          "Yes. Choose the \"English + Bangla\" option before extracting text from bilingual notices, textbooks, or receipts."
+        ],
+        [
+          "Does it support Unicode output (compatible with Avro/Bijoy)?",
+          "Yes. Output is standard Unicode Bengali text, which pastes cleanly into Google Docs, Microsoft Word, emails, and web forms."
+        ],
+        [
+          "Why does the first run take longer than later runs?",
+          "On first use, your browser downloads the Tesseract.js script and Bengali language model from jsDelivr CDN. Subsequent runs in the same browser are much faster."
+        ],
+        [
+          "Can I convert the extracted Bangla text into a Word file?",
+          "Yes. Export directly as a .docx file from the tool interface—no account or server upload is needed."
         ]
       ],
       "privacy": "Images are processed in your browser and are not uploaded to SnapKit. The OCR engine downloads from a public CDN on first use.",
@@ -2179,24 +2207,24 @@
       ],
       "page_specific_questions": [
         [
+          "How do I compress an image without losing noticeable quality?",
+          "For photos, try Quality 75–82 with WebP or JPG output and cap Max width at 1600 px. Most web and phone photos shrink significantly with minimal visible change."
+        ],
+        [
           "How do I compress an image to 100 KB?",
-          "Choose your image, type 100 in the Max size (KB) box, and select Compress. The tool lowers the quality and, if needed, the dimensions until the file is under 100 KB. The same steps work for 50 KB, 200 KB or any other size."
+          "Type 100 into Max size (KB) and press Compress. The tool searches for the highest quality that stays at or under 100 KB."
         ],
         [
-          "How do I reduce the size of a JPG photo without losing visible quality?",
-          "Start with a quality around 70 to 80. Most photos look the same on screen at that level while the file becomes much smaller. If you need a smaller file, lower the quality further or reduce the maximum width."
-        ],
-        [
-          "Can I compress a PNG?",
-          "PNG is lossless, so changing quality does not shrink it. For a much smaller file choose WebP or JPG as the output, or set a maximum size. JPG does not keep transparent areas; WebP does."
+          "Why did my PNG convert to WebP or JPG?",
+          "PNG is lossless, so it cannot hit strict KB limits reliably on its own. Switching to WebP or JPG allows much smaller files."
         ],
         [
           "Can I compress multiple images at once?",
-          "Yes. Select several images, compress them together, and download each result or use Download all."
+          "Yes. Drop or select several images at the same time; each one compresses in your browser and gets its own Download button."
         ],
         [
-          "How do I reduce a picture from MB to KB?",
-          "Set a maximum size in KB, for example 200, and optionally a maximum width such as 1920 px. Large camera photos often shrink from several MB to a few hundred KB with little visible change."
+          "Does this tool upload my photos anywhere?",
+          "No. All resizing and encoding run locally on your device via the HTML5 Canvas API."
         ]
       ],
       "privacy": "No. Images are read and compressed in your browser and the result is downloaded to your device. GitHub Pages may process normal website request logs as the host.",
@@ -2242,19 +2270,23 @@
       "page_specific_questions": [
         [
           "How do I split a PDF into separate pages?",
-          "Choose the PDF, pick Every page as its own PDF and select Split PDF. You get one file per page, which you can download one by one or as a ZIP."
+          "Choose the PDF, select \"Every page as its own PDF\", and click Split PDF. Download pages individually or together as a ZIP."
         ],
         [
           "Can I split a PDF by page range?",
-          "Yes. Choose the ranges mode and type ranges such as 1-3, 4-6, 9. Each range becomes its own PDF."
+          "Yes. Choose custom ranges and enter ranges such as 1-3, 4-6, 9. Each range becomes its own PDF file."
         ],
         [
           "Can I split a PDF into equal parts?",
-          "Yes. Choose One PDF for every N pages. With 10 pages and N = 5 you get two PDFs of five pages each."
+          "Yes. Select \"One PDF for every N pages\". For example, a 12-page PDF with N = 3 creates four 3-page PDFs."
         ],
         [
           "How do I split and merge PDF files?",
-          "Split the document here, then use Merge PDF to combine any of the pieces in the order you want."
+          "Split the document here, then open Merge PDF to recombine any of the parts in a new order."
+        ],
+        [
+          "Does splitting change my original file?",
+          "No. All output files are generated as fresh downloads in your browser."
         ]
       ],
       "privacy": "No. The PDF library loads from a CDN on first use, but your PDF bytes stay in this browser tab and are not sent to SnapKit or the CDN.",
@@ -2299,15 +2331,19 @@
       "page_specific_questions": [
         [
           "How do I make a photo 50 KB or less?",
-          "Choose the photo, leave the limit at 50, and select Compress. The tool lowers quality, then the dimensions in small steps, until the file fits."
+          "Choose the photo, leave Max size at 50, and click Compress. The tool lowers quality first, then scales dimensions gently until the file fits."
         ],
         [
           "Will my photo look blurry at 50 KB?",
-          "Small files need lower quality or fewer pixels, so some softness is possible. For passport-size photos and signatures it is usually hard to notice at normal size."
+          "Small files need fewer pixels or lower quality. For passport-size photos and signatures displayed at small dimensions, text and facial features usually stay clear when properly cropped."
         ],
         [
           "Why is my result under 50 KB, not exactly 50?",
-          "The tool picks the best quality that is at or below your limit. A result a few KB under the limit is normal."
+          "The tool selects the best quality at or below 50 KB. A file between 42 KB and 49 KB safely satisfies strict upload limits."
+        ],
+        [
+          "What if my signature still exceeds 50 KB?",
+          "Set Max width to 350 or 400 px and pick JPG output, then press Compress again."
         ]
       ],
       "privacy": "No. Images are read and compressed in your browser and the result is downloaded to your device. GitHub Pages may process normal website request logs as the host.",
@@ -2353,15 +2389,23 @@
       "page_specific_questions": [
         [
           "How do I compress a JPG to 100 KB?",
-          "Choose the JPG, keep the limit at 100 and select Compress. The tool finds the highest quality that fits under 100 KB and reduces the dimensions only if it must."
+          "Choose the JPG, keep Max size at 100, and select Compress. The tool finds the highest quality that fits under 100 KB and reduces dimensions only if required."
         ],
         [
           "Can I compress a PNG to 100 KB?",
-          "Yes, but PNG is lossless. When you set a size limit, the PNG is saved as WebP (or JPG if WebP is unavailable) so it can reach the target."
+          "Yes. Because PNG is lossless, setting a 100 KB limit saves the result as WebP (or JPG if needed) so it can actually reach the target size."
+        ],
+        [
+          "What if an application portal only accepts JPG (not WebP)?",
+          "Select JPG from the Output dropdown before pressing Compress. The tool fills any transparent area with white and outputs a standard .jpg file under 100 KB."
         ],
         [
           "Can I compress several images to 100 KB at once?",
-          "Yes. Select multiple images; each one is compressed to its own file under the limit."
+          "Yes. Select multiple files together; each image is compressed separately right inside your browser."
+        ],
+        [
+          "Why is the downloaded file 95 KB instead of exactly 100 KB?",
+          "The compressor picks the highest quality setting that stays at or below your limit, so landing a few KB below 100 KB is normal and ensures portals accept it."
         ]
       ],
       "privacy": "No. Images are read and compressed in your browser and the result is downloaded to your device. GitHub Pages may process normal website request logs as the host.",
@@ -2457,11 +2501,15 @@
       "page_specific_questions": [
         [
           "How do I compress an image to 200 KB?",
-          "Choose the image, keep the limit at 200 and select Compress. The result is saved as a new file; your original is unchanged."
+          "Choose the image, leave Max size at 200, and press Compress. A new file under 200 KB is created locally in your browser."
         ],
         [
           "Will compressing to 200 KB reduce quality?",
-          "Yes, a little. The tool picks the best quality that fits, so a photo that is already small loses very little."
+          "Slightly, depending on how large the original is. Modern 3–5 MB phone photos shrink dramatically at 200 KB while still looking sharp on screens."
+        ],
+        [
+          "Is 200 KB good for scanned documents?",
+          "Yes for single-page certificates or ID photos at 1200–1600 px width. Always check small printed numbers after compression."
         ]
       ],
       "privacy": "No. Images are read and compressed in your browser and the result is downloaded to your device. GitHub Pages may process normal website request logs as the host.",
@@ -2541,6 +2589,7 @@
       "operation": "image",
       "purpose": "Change photo and picture dimensions for social media, websites, forms or email. Enter new dimensions, keep aspect ratio, and download instantly.",
       "important_details": "Image resizing is performed using browser high-quality canvas bicubic interpolation. Files are processed locally on your device without upload.",
+      "additional_details": "Exact pixel resizing is essential for passport photos, online job portals, YouTube thumbnails, profile avatars, and website graphics. Enter a width or height while keeping the aspect ratio locked so your photo never looks stretched.",
       "steps": [
         "Choose an image from your device.",
         "Enter your desired width and height in pixels.",
@@ -2552,13 +2601,31 @@
           "Yes. It is free, has no file size limit, and runs completely in your browser."
         ]
       ],
+      "page_specific_questions": [
+        [
+          "How do I resize an image to exact pixels (like 300×300)?",
+          "Upload the image, uncheck \"Maintain Aspect Ratio\" only if your source is already square (or crop it first), enter 300 for Width and 300 for Height, and click Resize & Download."
+        ],
+        [
+          "Will resizing reduce image quality?",
+          "Scaling down usually preserves sharp detail nicely. Scaling up far beyond original dimensions can look blurry because no new real detail exists in the file."
+        ],
+        [
+          "Can I resize an image AND make it under 100 KB?",
+          "Yes. Resize to your target pixel dimensions first on this page, then open Compress Image to 100 KB to hit the exact file-size limit."
+        ],
+        [
+          "Are my photos uploaded to a server?",
+          "No. Resizing happens completely in your browser tab and downloads directly to your device."
+        ]
+      ],
       "related_tool_ids": [],
       "pages": [
         {
           "language": "en",
           "url": "https://snapkittools.online/tools/resize-image/",
-          "title": "Resize Image Online Free – Change Photo Dimensions | SnapKit",
-          "description": "Resize images online for free. Enter custom width and height in pixels and download your resized photo without quality loss. 100% private in browser.",
+          "title": "Resize Image Online Free – Change Width & Height (px) | SnapKit",
+          "description": "Resize JPG, PNG and WebP images to exact pixel dimensions online for free. Keep aspect ratio, preview locally, and download instantly with zero uploads.",
           "heading": "Resize Image Online Free",
           "summary": "Change photo and picture dimensions for social media, websites, forms or email. Enter new dimensions, keep aspect ratio, and download instantly.",
           "privacy_note": "✳ Processed locally on your device in real-time. Zero server uploads."
