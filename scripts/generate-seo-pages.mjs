@@ -101,6 +101,12 @@ for (const route of routes) {
   } else if (route.tool === 'certificate') {
     toolMountHtml = `<div data-tool-certificate></div>\n<p class="privacy">✳ Generated directly on your device canvas. Names, logos, and signatures are never uploaded.</p>`;
     toolScriptHtml = '<script src="../../certificate-tool.js" defer></script>';
+  } else if (route.tool === 'qr') {
+    toolMountHtml = `<div data-tool-qr></div>\n<p class="privacy">✳ QR codes are rendered locally in your browser (qrcode-generator loads from jsDelivr CDN on first use). Your text, URLs, and Wi-Fi passwords are not uploaded to SnapKit.</p>`;
+    toolScriptHtml = '<script src="../../qr-tool.js" defer></script>';
+  } else if (route.tool === 'passport') {
+    toolMountHtml = `<div data-tool-passport></div>\n<p class="privacy">✳ Cropped, adjusted, and tiled directly inside your browser. Your personal photos never leave your device.</p>`;
+    toolScriptHtml = '<script src="../../passport-tool.js" defer></script>';
   } else if (route.mode) {
     toolMountHtml = `<div data-tool-converter data-mode="${esc(route.mode)}"></div>\n<p class="privacy">✳ Processed locally on your device in real-time. Zero server uploads.</p>`;
     toolScriptHtml = '<script src="../../converter-tool.js" defer></script>';

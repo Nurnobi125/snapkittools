@@ -2846,6 +2846,128 @@
           "privacy_note": "✳ Generated directly on your device canvas. Names, logos, and signatures are never uploaded."
         }
       ]
+    },
+    {
+      "id": "snapkit:qr-code-generator",
+      "slug": "qr-code-generator",
+      "category": "text",
+      "operation": "utility",
+      "app_tool_id": "qr",
+      "purpose": "Create scannable QR codes in seconds for links, Wi-Fi passwords, emails, phone numbers, and WhatsApp chats. Customize colors, add your logo, and export high-resolution PNG or vector SVG.",
+      "important_details": "All QR codes are drawn locally on your device using standard byte-mode encoding (UTF-8 supported). The qrcode-generator script loads from jsDelivr CDN on first use, while your text, URLs, and Wi-Fi credentials stay inside this browser tab.",
+      "additional_details": "Static QR codes generated here work forever with zero scan tracking, no account, and no paywall—ideal for business cards, menus, shop posters, Wi-Fi signs, and product packaging.",
+      "steps": [
+        "Pick a content type: URL / Text, Wi-Fi, Email, or Phone / WhatsApp.",
+        "Enter your details, customize foreground/background colors, and optionally upload a center logo.",
+        "Choose PNG (512, 1024, or 2048 px) or vector SVG and download instantly."
+      ],
+      "common_questions": [
+        [
+          "Do SnapKit QR codes expire?",
+          "No. These are static QR codes that encode your data directly—they never expire, have no scan limits, and do not redirect through third-party tracking servers."
+        ]
+      ],
+      "page_specific_questions": [
+        [
+          "Do these QR codes expire or have scan limits?",
+          "No. They are permanent static QR codes—your data is embedded directly inside the pattern with zero third-party redirect links."
+        ],
+        [
+          "Can I make a Wi-Fi QR code for guests?",
+          "Yes. Select the Wi-Fi tab, enter your network name (SSID), password, and security type (usually WPA/WPA2/WPA3)."
+        ],
+        [
+          "Can I put my logo in the center of the QR code?",
+          "Yes. Upload a square PNG logo and the tool automatically boosts error correction to H (30%) for reliable scanning."
+        ],
+        [
+          "Which format is best for printing—PNG or SVG?",
+          "SVG is best for professional print design because it scales infinitely without blur. For direct uploads or logo-embedded codes, choose PNG at 1024 or 2048 px."
+        ],
+        [
+          "Are my URLs or Wi-Fi passwords sent to a server?",
+          "No. The QR code library loads from jsDelivr CDN on first use, while every character you enter stays locally inside your browser."
+        ]
+      ],
+      "limitations": "Always test-scan your QR code with a phone camera before printing. Keep strong contrast (dark foreground on light background) and avoid putting a logo on top unless Error Correction is set to H (30%).",
+      "related_tool_ids": [
+        "snapkit:url-encoder",
+        "snapkit:url-parser",
+        "snapkit:image-compressor",
+        "snapkit:color-contrast-checker"
+      ],
+      "pages": [
+        {
+          "language": "en",
+          "url": "https://snapkittools.online/tools/qr-code-generator/",
+          "title": "Free QR Code Generator – URL, Wi-Fi, WhatsApp, PNG & SVG | SnapKit",
+          "description": "Generate custom QR codes for URLs, Wi-Fi, email, phone, and WhatsApp online for free. Add a center logo and download crisp PNG or vector SVG with zero sign-up.",
+          "heading": "Free QR Code Generator Online",
+          "summary": "Create scannable QR codes in seconds for links, Wi-Fi passwords, emails, phone numbers, and WhatsApp chats. Customize colors, add your logo, and export high-resolution PNG or vector SVG.",
+          "privacy_note": "✳ QR codes are rendered locally in your browser (qrcode-generator loads from jsDelivr CDN on first use). Your text, URLs, and Wi-Fi passwords are not uploaded to SnapKit."
+        }
+      ]
+    },
+    {
+      "id": "snapkit:passport-photo-maker",
+      "slug": "passport-photo-maker",
+      "category": "image",
+      "operation": "image",
+      "app_tool_id": "passport",
+      "purpose": "Make properly sized passport, visa, and online job-portal photos right in your browser. Drag to align your face inside the oval guide, adjust brightness, cap file size in KB, and download a single JPG or a 4×6\" print sheet.",
+      "important_details": "All cropping, brightness/contrast adjustments, KB compression, and 4×6\" sheet tiling (1800×1200 px at 300 DPI) happen strictly on your device with zero uploads to SnapKit.",
+      "additional_details": "Whether you are preparing a Teletalk/BCS job application photo, a scanned signature, or a visa headshot for printing, this tool combines exact pixel sizing, face alignment, KB compression, and 4×6\" sheet layout in one place.",
+      "steps": [
+        "Select your required preset (Bangladesh 300×300, Signature 300×80, 35×45 mm Passport/Visa, US 2×2 in, India 200×230, or Custom).",
+        "Upload a front-facing photo, drag and zoom to center your face inside the oval guide, and tweak brightness/contrast if needed.",
+        "Set an optional Max File Size (KB) and click Download Photo (JPG) or Download 4×6\" Print Sheet."
+      ],
+      "common_questions": [
+        [
+          "Are my personal passport photos uploaded anywhere?",
+          "No. Every step runs directly inside your browser canvas. Your photo never leaves your device."
+        ]
+      ],
+      "page_specific_questions": [
+        [
+          "Can I make a 300×300 px photo under 100 KB for Bangladesh job portals?",
+          "Yes. Choose \"Bangladesh Job Portal (300×300 px)\" — Max File Size is pre-set to 100 KB so you can align and download a ready JPG in one step."
+        ],
+        [
+          "Can I resize a 300×80 px signature under 60 KB?",
+          "Yes. Select \"Bangladesh Signature (300×80 px)\" and upload a clear photo of your signature on white paper."
+        ],
+        [
+          "How do I print multiple passport photos cheaply on a 4×6\" sheet?",
+          "Click \"Download 4×6\" Print Sheet\" to export a 1800×1200 px (300 DPI) tiled JPG with light cut outlines ready for any local photo print shop."
+        ],
+        [
+          "Will the oval face guide appear in my downloaded photo?",
+          "No. The guide is an on-screen SVG overlay only and is never included in the exported JPG."
+        ],
+        [
+          "Are my photos uploaded to SnapKit servers?",
+          "No. Everything runs 100% locally in your browser using HTML5 Canvas."
+        ]
+      ],
+      "limitations": "Take the photo facing a window or bright even light against a plain wall. If the tool cannot remove a busy background, start with a plain white or light-colored background for official portals.",
+      "related_tool_ids": [
+        "snapkit:resize-image",
+        "snapkit:compress-image-to-100kb",
+        "snapkit:compress-image-to-50kb",
+        "snapkit:remove-image-metadata"
+      ],
+      "pages": [
+        {
+          "language": "en",
+          "url": "https://snapkittools.online/tools/passport-photo-maker/",
+          "title": "Passport Photo Maker Online – 300×300, 35×45 mm, 2×2 in & Print Sheet | SnapKit",
+          "description": "Crop and resize passport, visa, and job-form photos (300×300, 300×80 signature, 35×45 mm, 2×2 in) with optional KB limit and printable 4×6 sheet. No upload.",
+          "heading": "Free Passport Photo Maker Online",
+          "summary": "Make properly sized passport, visa, and online job-portal photos right in your browser. Drag to align your face inside the oval guide, adjust brightness, cap file size in KB, and download a single JPG or a 4×6\" print sheet.",
+          "privacy_note": "✳ Cropped, adjusted, and tiled directly inside your browser. Your personal photos never leave your device."
+        }
+      ]
     }
   ]
 }

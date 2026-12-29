@@ -1141,5 +1141,47 @@
     "faq": "Is there any watermark on the downloaded certificate?",
     "faqAnswer": "No. Every certificate downloads cleanly at 1600×1131 px with zero SnapKit watermark and no account required.",
     "whyA": "If the Print / Save as PDF window does not open, your browser pop-up blocker may be active. Allow pop-ups for this site or use Download PNG and print the image directly."
+  },
+  {
+    "slug": "qr-code-generator",
+    "kind": "utility",
+    "tool": "qr",
+    "group": "text",
+    "heading": "Free QR Code Generator Online",
+    "title": "Free QR Code Generator – URL, Wi-Fi, WhatsApp, PNG & SVG | SnapKit",
+    "description": "Generate custom QR codes for URLs, Wi-Fi, email, phone, and WhatsApp online for free. Add a center logo and download crisp PNG or vector SVG with zero sign-up.",
+    "intro": "Create scannable QR codes in seconds for links, Wi-Fi passwords, emails, phone numbers, and WhatsApp chats. Customize colors, add your logo, and export high-resolution PNG or vector SVG.",
+    "detail": "All QR codes are drawn locally on your device using standard byte-mode encoding (UTF-8 supported). The qrcode-generator script loads from jsDelivr CDN on first use, while your text, URLs, and Wi-Fi credentials stay inside this browser tab.",
+    "howTitle": "How to create a QR code online",
+    "steps": [
+      "Pick a content type: URL / Text, Wi-Fi, Email, or Phone / WhatsApp.",
+      "Enter your details, customize foreground/background colors, and optionally upload a center logo.",
+      "Choose PNG (512, 1024, or 2048 px) or vector SVG and download instantly."
+    ],
+    "category": "FREE ONLINE QR CODE TOOL",
+    "faq": "Do SnapKit QR codes expire?",
+    "faqAnswer": "No. These are static QR codes that encode your data directly—they never expire, have no scan limits, and do not redirect through third-party tracking servers.",
+    "whyA": "Always test-scan your QR code with a phone camera before printing. Keep strong contrast (dark foreground on light background) and avoid putting a logo on top unless Error Correction is set to H (30%)."
+  },
+  {
+    "slug": "passport-photo-maker",
+    "kind": "image",
+    "tool": "passport",
+    "group": "image",
+    "heading": "Free Passport Photo Maker Online",
+    "title": "Passport Photo Maker Online – 300×300, 35×45 mm, 2×2 in & Print Sheet | SnapKit",
+    "description": "Crop and resize passport, visa, and job-form photos (300×300, 300×80 signature, 35×45 mm, 2×2 in) with optional KB limit and printable 4×6 sheet. No upload.",
+    "intro": "Make properly sized passport, visa, and online job-portal photos right in your browser. Drag to align your face inside the oval guide, adjust brightness, cap file size in KB, and download a single JPG or a 4×6\" print sheet.",
+    "detail": "All cropping, brightness/contrast adjustments, KB compression, and 4×6\" sheet tiling (1800×1200 px at 300 DPI) happen strictly on your device with zero uploads to SnapKit.",
+    "howTitle": "How to make a passport or job-form photo",
+    "steps": [
+      "Select your required preset (Bangladesh 300×300, Signature 300×80, 35×45 mm Passport/Visa, US 2×2 in, India 200×230, or Custom).",
+      "Upload a front-facing photo, drag and zoom to center your face inside the oval guide, and tweak brightness/contrast if needed.",
+      "Set an optional Max File Size (KB) and click Download Photo (JPG) or Download 4×6\" Print Sheet."
+    ],
+    "category": "FREE ONLINE PHOTO TOOL",
+    "faq": "Are my personal passport photos uploaded anywhere?",
+    "faqAnswer": "No. Every step runs directly inside your browser canvas. Your photo never leaves your device.",
+    "whyA": "Take the photo facing a window or bright even light against a plain wall. If the tool cannot remove a busy background, start with a plain white or light-colored background for official portals."
   }
 ]

@@ -1913,5 +1913,180 @@
       "resize-image",
       "merge-pdf"
     ]
+  },
+  "qr-code-generator": {
+    "title": "Free QR Code Generator – URL, Wi-Fi, WhatsApp, PNG & SVG",
+    "description": "Generate custom QR codes for URLs, Wi-Fi, email, phone, and WhatsApp online for free. Add a center logo and download crisp PNG or vector SVG with zero sign-up.",
+    "extra": "Static QR codes generated here work forever with zero scan tracking, no account, and no paywall—ideal for business cards, menus, shop posters, Wi-Fi signs, and product packaging.",
+    "guides": [
+      {
+        "h2": "QR code types & PNG vs SVG export",
+        "p": "Choose the right preset so phone cameras automatically open the correct app when scanned:",
+        "table": {
+          "headers": [
+            "Preset / Format",
+            "What it does",
+            "Best use case"
+          ],
+          "rows": [
+            [
+              "URL / Text",
+              "Encodes web links, messages, or plain notes",
+              "Posters, flyers, menus, resumes"
+            ],
+            [
+              "Wi-Fi",
+              "Auto-connects phones without typing long passwords",
+              "Cafes, offices, guest rooms, homes"
+            ],
+            [
+              "Email",
+              "Opens mail app with recipient, subject & body pre-filled",
+              "Support cards, business flyers"
+            ],
+            [
+              "Phone / WhatsApp",
+              "Dials a number or opens a direct wa.me chat",
+              "Shop banners, delivery cards, portfolios"
+            ],
+            [
+              "PNG (512–2048 px)",
+              "Raster image; keeps uploaded center logo",
+              "Social media, websites, quick printing"
+            ],
+            [
+              "SVG (Vector)",
+              "Infinite sharpness at any print size",
+              "Banners, billboards, packaging, graphic design"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Rules for QR codes that scan fast every time",
+        "list": [
+          "Always keep the foreground much darker than the background—avoid light yellow or low-contrast colors.",
+          "When adding a center logo, keep Error Correction at H (30%) so scanners recover hidden modules cleanly.",
+          "Print QR codes at least 2.5 × 2.5 cm (1 × 1 inch) for close hand scanning, and larger for posters or walls.",
+          "Test-scan on both Android and iPhone cameras before printing hundreds of copies."
+        ],
+        "note": "Because SVG exports clean vector rectangles without raster images, use PNG export whenever you want the center logo included."
+      }
+    ],
+    "faq": [
+      [
+        "Do these QR codes expire or have scan limits?",
+        "No. They are permanent static QR codes—your data is embedded directly inside the pattern with zero third-party redirect links."
+      ],
+      [
+        "Can I make a Wi-Fi QR code for guests?",
+        "Yes. Select the Wi-Fi tab, enter your network name (SSID), password, and security type (usually WPA/WPA2/WPA3)."
+      ],
+      [
+        "Can I put my logo in the center of the QR code?",
+        "Yes. Upload a square PNG logo and the tool automatically boosts error correction to H (30%) for reliable scanning."
+      ],
+      [
+        "Which format is best for printing—PNG or SVG?",
+        "SVG is best for professional print design because it scales infinitely without blur. For direct uploads or logo-embedded codes, choose PNG at 1024 or 2048 px."
+      ],
+      [
+        "Are my URLs or Wi-Fi passwords sent to a server?",
+        "No. The QR code library loads from jsDelivr CDN on first use, while every character you enter stays locally inside your browser."
+      ]
+    ],
+    "bnH": "ফ্রি QR কোড জেনারেটর (URL, Wi-Fi, WhatsApp, PNG ও SVG)",
+    "bnP": "কোনো মেয়াদ বা ওয়াটারমার্ক ছাড়াই ওয়েবসাইট লিংক, Wi-Fi পাসওয়ার্ড, ইমেইল, ফোন নম্বর ও WhatsApp চ্যাটের QR কোড তৈরি করুন। পছন্দের রঙ ও মাঝখানে নিজের লোগো যুক্ত করে হাই-রেজোলিউশন PNG (২০৪৮ px পর্যন্ত) বা ভেক্টর SVG ডাউনলোড করুন। আপনার কোনো ডাটা SnapKit সার্ভারে আপলোড হয় না।",
+    "related": [
+      "url-encoder",
+      "url-parser",
+      "image-compressor",
+      "color-contrast-checker"
+    ]
+  },
+  "passport-photo-maker": {
+    "title": "Passport Photo Maker Online – 300×300, 35×45 mm, 2×2 in & Print Sheet",
+    "description": "Crop and resize passport, visa, and job-form photos (300×300, 300×80 signature, 35×45 mm, 2×2 in) with optional KB limit and printable 4×6 sheet. No upload.",
+    "extra": "Whether you are preparing a Teletalk/BCS job application photo, a scanned signature, or a visa headshot for printing, this tool combines exact pixel sizing, face alignment, KB compression, and 4×6\" sheet layout in one place.",
+    "guides": [
+      {
+        "h2": "Official preset sizes included in this tool",
+        "p": "Always confirm the latest rules on your official application portal before submitting:",
+        "table": {
+          "headers": [
+            "Preset",
+            "Exact pixels",
+            "Typical KB cap"
+          ],
+          "rows": [
+            [
+              "Bangladesh Job Portal (Teletalk / BCS)",
+              "300 × 300 px",
+              "100 KB (default)"
+            ],
+            [
+              "Bangladesh Job Portal Signature",
+              "300 × 80 px",
+              "60 KB (default)"
+            ],
+            [
+              "BD / India / UK / Schengen (35×45 mm @ 300 DPI)",
+              "413 × 531 px",
+              "Check portal"
+            ],
+            [
+              "US Passport / Visa (2×2 in @ 300 DPI)",
+              "600 × 600 px",
+              "240 KB (default)"
+            ],
+            [
+              "India Job Portal / PAN",
+              "200 × 230 px",
+              "50 KB (default)"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "How to take a great phone photo that portals accept",
+        "list": [
+          "Stand about 1 meter (3 feet) away from a plain white or light-colored wall to avoid dark shadows behind your head.",
+          "Face a window or bright even indoor light—avoid harsh overhead bulbs or strong side shadows.",
+          "Keep both eyes level with the green dashed guide line and leave a small margin above the top of your head.",
+          "Keep a neutral expression, remove dark glasses or hats, and use the Brightness/Contrast sliders gently if the shot looks dim."
+        ],
+        "note": "The white/green face guide overlay is only for alignment on screen—it is never drawn into your downloaded JPG or 4×6\" print sheet. This tool does not run automatic AI background removal, so starting near a plain wall gives the best official result."
+      }
+    ],
+    "faq": [
+      [
+        "Can I make a 300×300 px photo under 100 KB for Bangladesh job portals?",
+        "Yes. Choose \"Bangladesh Job Portal (300×300 px)\" — Max File Size is pre-set to 100 KB so you can align and download a ready JPG in one step."
+      ],
+      [
+        "Can I resize a 300×80 px signature under 60 KB?",
+        "Yes. Select \"Bangladesh Signature (300×80 px)\" and upload a clear photo of your signature on white paper."
+      ],
+      [
+        "How do I print multiple passport photos cheaply on a 4×6\" sheet?",
+        "Click \"Download 4×6\" Print Sheet\" to export a 1800×1200 px (300 DPI) tiled JPG with light cut outlines ready for any local photo print shop."
+      ],
+      [
+        "Will the oval face guide appear in my downloaded photo?",
+        "No. The guide is an on-screen SVG overlay only and is never included in the exported JPG."
+      ],
+      [
+        "Are my photos uploaded to SnapKit servers?",
+        "No. Everything runs 100% locally in your browser using HTML5 Canvas."
+      ]
+    ],
+    "bnH": "পাসপোর্ট ছবি ও চাকরির আবেদনের ফটো মেকার (300×300, 300×80, 35×45 mm)",
+    "bnP": "বাংলাদেশি চাকরির ফর্ম (Teletalk/BCS 300×300 px ছবি ১০০ KB-এর নিচে ও 300×80 px সিগনেচার ৬০ KB-এর নিচে), পাসপোর্ট (35×45 mm), আমেরিকান ভিসা (2×2 in) এবং ইন্ডিয়ান পোর্টালের মাপে ছবি ক্রপ ও সাইজ করুন। এক ক্লিকেই ৪×৬ ইঞ্চি প্রিন্ট শিটও নামাতে পারবেন—ছবি কোথাও আপলোড হয় না।",
+    "related": [
+      "resize-image",
+      "compress-image-to-100kb",
+      "compress-image-to-50kb",
+      "remove-image-metadata"
+    ]
   }
 }

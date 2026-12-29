@@ -28,7 +28,8 @@ const EN = {
   'tip-calculator': 'Tip calculator', 'age-calculator': 'Age calculator', 'date-difference-calculator': 'Date difference', 'color-contrast-checker': 'Contrast checker',
   'lorem-ipsum-generator': 'Lorem ipsum', 'text-compare': 'Text compare', 'url-parser': 'URL parser', 'essay-word-counter': 'Essay word counter',
   'ocr-online': 'Online OCR', 'image-to-text': 'Image to text', 'image-to-word': 'Image to Word', 'bangla-ocr': 'Bangla OCR',
-  'typing-speed-test': 'Typing speed test', 'certificate-generator': 'Certificate generator'
+  'typing-speed-test': 'Typing speed test', 'certificate-generator': 'Certificate generator',
+  'qr-code-generator': 'QR code generator', 'passport-photo-maker': 'Passport photo maker'
 };
 const T = {
   en: { home: '/', priv: '/privacy.html', convert: 'Convert', all: 'All tools', apps: 'Windows apps', everyday: '700+ everyday tools', pages: 'All tool pages', menu: 'Menu', lang: 'Language',

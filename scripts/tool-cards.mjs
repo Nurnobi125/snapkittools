@@ -82,6 +82,8 @@ const ICONS = {
   'bangla-ocr': ocr,
   'typing-speed-test': 'M2 7h20v11H2zM6 11h.01M10 11h.01M14 11h.01M18 11h.01M7 15h10',
   'certificate-generator': 'M4 4h16v12H4zM8 8h8M8 11h5M16 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM15 19.5l-1 2.5 2-1 2 1-1-2.5',
+  'qr-code-generator': 'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h-3zM19 14h2v2h-2zM14 19h2v2h-2zM18 18h3v3h-3z',
+  'passport-photo-maker': 'M4 3h16v18H4zM12 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM7 18c0-2.5 2.2-4 5-4s5 1.5 5 4',
   convert: 'M4 8h15l-4-4m4 4-4 4M20 16H5l4 4m-4-4 4-4'
 };
 const iconPath = (r) => ICONS[r.slug] || ICONS[r.iconAs] || ICONS.convert;
