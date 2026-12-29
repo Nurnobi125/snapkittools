@@ -80,6 +80,8 @@ const ICONS = {
   'image-to-text': ocr,
   'image-to-word': `${ocr}M14 14l1 2 1-2 1 2 1-2`,
   'bangla-ocr': ocr,
+  'typing-speed-test': 'M2 7h20v11H2zM6 11h.01M10 11h.01M14 11h.01M18 11h.01M7 15h10',
+  'certificate-generator': 'M4 4h16v12H4zM8 8h8M8 11h5M16 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM15 19.5l-1 2.5 2-1 2 1-1-2.5',
   convert: 'M4 8h15l-4-4m4 4-4 4M20 16H5l4 4m-4-4 4-4'
 };
 const iconPath = (r) => ICONS[r.slug] || ICONS[r.iconAs] || ICONS.convert;

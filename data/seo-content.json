@@ -1748,5 +1748,170 @@
     ],
     "bnH": "ছবি সঠিক পিক্সেল সাইজে (Width × Height) রিসাইজ করুন",
     "bnP": "চাকরির আবেদনের ছবি (যেমন 300×300 px), সিগনেচার (300×80 px), ইউটিউব থাম্বনেইল বা ওয়েবসাইটের ছবির মাপ বদলাতে Width ও Height দিন। ছবি চ্যাপ্টা না করতে \"Maintain Aspect Ratio\" চালু রাখুন। পোর্টালে যদি KB সীমাও থাকে, তবে রিসাইজের পর Compress Image পেজে গিয়ে ৫০ বা ১০০ KB করে নিন।"
+  },
+  "typing-speed-test": {
+    "title": "Typing Speed Test Online Free – WPM, Accuracy & Bangla",
+    "description": "Test your keyboard typing speed (WPM), accuracy, and CPM online for free. Practice English, numbers, code, and Bangla typing with zero sign-up.",
+    "extra": "Standard WPM counts every 5 correctly typed characters (including spaces) as one word. This tool updates live as you type so you can instantly spot slow keys or accuracy dips.",
+    "guides": [
+      {
+        "h2": "Average typing speed benchmarks (WPM)",
+        "p": "Knowing how your score compares helps set realistic practice goals for school, office work, freelancing, or programming:",
+        "table": {
+          "headers": [
+            "Level",
+            "Speed (WPM)",
+            "Typical use case"
+          ],
+          "rows": [
+            [
+              "Beginner",
+              "Below 30 WPM",
+              "Still looking down at keys; focus on finger placement first"
+            ],
+            [
+              "Steady / Average",
+              "30–44 WPM",
+              "Comfortable for everyday email, chat, and basic notes"
+            ],
+            [
+              "Above Average",
+              "45–64 WPM",
+              "Strong pace for office jobs, students, and data entry"
+            ],
+            [
+              "Fast",
+              "65–89 WPM",
+              "Competitive speed for writers, freelancers, and support roles"
+            ],
+            [
+              "Pro Typist",
+              "90+ WPM",
+              "Top speed for heavy daily typing and fast transcription"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "How to increase your WPM faster",
+        "list": [
+          "Aim for 95%+ accuracy before pushing speed—correcting backspaces slows you down far more than typing calmly.",
+          "Practice 10 minutes daily using 60-second runs rather than one long exhausting session.",
+          "Rest your index fingers on the F and J home-row bumps and try not to look down at the keyboard.",
+          "Use the \"Numbers & Symbols\" mode for data entry and invoices, or \"Code\" mode for JavaScript syntax practice."
+        ],
+        "note": "Your personal best WPM for each mode and timer is saved locally in your browser via localStorage. Nothing you type is ever sent to any server."
+      }
+    ],
+    "faq": [
+      [
+        "How is WPM calculated in this typing test?",
+        "WPM uses the standard formula: (correct characters ÷ 5) ÷ elapsed minutes. CPM tracks total correct characters per minute."
+      ],
+      [
+        "Does it support Bangla (বাংলা) typing speed tests?",
+        "Yes. Select the \"বাংলা (Bangla)\" mode and type using your Unicode Bangla keyboard (such as Avro or Bijoy Unicode)."
+      ],
+      [
+        "What is a good typing speed for jobs and freelancing?",
+        "Most office and administrative roles look for 40–55 WPM with 95% or higher accuracy. Professional typists and writers often type 65–90+ WPM."
+      ],
+      [
+        "Is my personal best score saved?",
+        "Yes, locally inside your browser for each mode and duration. Clearing browser site data will reset it."
+      ],
+      [
+        "Can I reset the test quickly without a mouse?",
+        "Yes. Press the Escape (Esc) key while typing to reset the passage and timer instantly."
+      ]
+    ],
+    "bnH": "কিবোর্ড টাইপিং স্পিড টেস্ট (ইংরেজি ও বাংলা WPM)",
+    "bnP": "এখানে ১৫, ৩০, ৬০ বা ১২০ সেকেন্ডের টাইপিং টেস্ট দিয়ে আপনার আসল WPM, CPM এবং নির্ভুলতা (Accuracy %) যাচাই করতে পারবেন। ইংরেজি ছাড়াও সংখ্যা/চিহ্ন, কোড এবং বাংলা (Unicode/Avro) টাইপিং প্র্যাকটিস করার সুবিধা রয়েছে। আপনার সর্বোচ্চ স্কোর ব্রাউজারেই সেভ থাকে—কোনো অ্যাকাউন্ট লাগে না।",
+    "related": [
+      "word-counter",
+      "character-counter",
+      "essay-word-counter",
+      "text-compare"
+    ]
+  },
+  "certificate-generator": {
+    "title": "Free Certificate Generator Online – Download PNG & PDF",
+    "description": "Create and download professional certificates online for free. Choose 4 templates, add logo and signature, and export high-res PNG or PDF with no watermark.",
+    "extra": "Ideal for workshops, schools, coaching centers, online courses, internships, employee recognition, competitions, and volunteer awards.",
+    "guides": [
+      {
+        "h2": "Included templates & customization options",
+        "p": "Switch between four print-ready A4 landscape templates (1600×1131 px) and preview every edit immediately before downloading:",
+        "table": {
+          "headers": [
+            "Template",
+            "Visual style",
+            "Best for"
+          ],
+          "rows": [
+            [
+              "Classic Gold Border",
+              "Double frame, corner ornaments, serif title",
+              "Awards, diplomas, ceremonies, schools"
+            ],
+            [
+              "Modern Minimal",
+              "Vertical accent bars, crisp sans-serif type",
+              "Bootcamps, tech workshops, webinars"
+            ],
+            [
+              "Emerald Corporate",
+              "Dark header band, gold accent divider",
+              "Employee awards, internships, business training"
+            ],
+            [
+              "Academic Crest",
+              "Formal inner matte frame and dark border",
+              "Universities, coaching exams, seminars"
+            ]
+          ]
+        }
+      },
+      {
+        "h2": "Tips for crisp print-ready certificates",
+        "list": [
+          "Upload a transparent PNG logo and transparent PNG signature image for the cleanest look on light certificate backgrounds.",
+          "Leave the 2nd Signatory box empty to automatically display the formatted Issue Date on the right side; fill it in to show two signatories with the date centered below.",
+          "Use the Generate ID button (↻) to assign a unique certificate number like SK-2026-84192 to each recipient.",
+          "Click \"Print / Save as PDF\" and select Landscape orientation with zero margins in your browser print dialog for an exact A4 PDF."
+        ],
+        "note": "All rendering runs locally inside your browser. Recipient names, uploaded logos, and handwritten signature images are never uploaded to SnapKit."
+      }
+    ],
+    "faq": [
+      [
+        "Can I download certificates without a watermark?",
+        "Yes. Both the 1600×1131 px PNG download and the Print / Save as PDF export are completely watermark-free."
+      ],
+      [
+        "Can I upload my own organization logo and signature?",
+        "Yes. Use the local Logo and Signature upload fields. Transparent PNG files blend most cleanly onto the canvas."
+      ],
+      [
+        "Can I add two signatures to one certificate?",
+        "Yes. Enter a name in the \"2nd Signatory (optional)\" field and both signatures appear side-by-side, with the issue date moved neatly to the bottom line."
+      ],
+      [
+        "Are recipient names or signature images uploaded to a server?",
+        "No. The certificate is drawn directly in your browser using HTML5 Canvas. Nothing leaves your device."
+      ],
+      [
+        "What paper size is the exported certificate?",
+        "The canvas uses a 1600×1131 px ratio matching standard A4 landscape proportions, crisp for both digital sharing and printing."
+      ]
+    ],
+    "bnH": "ফ্রি সার্টিফিকেট জেনারেটর (PNG ও PDF ডাউনলোড)",
+    "bnP": "কোনো ওয়াটারমার্ক ছাড়াই মাত্র ১ মিনিটে কোর্স, ওয়ার্কশপ, স্কুল বা অফিসের জন্য প্রফেশনাল সার্টিফিকেট তৈরি করুন। ৪টি টেমপ্লেট, ৫টি রঙ, নিজের লোগো ও সিগনেচার যুক্ত করার সুবিধা এবং হাই-রেজোলিউশন PNG ও A4 PDF এক্সপোর্ট সম্পূর্ণ ফ্রি। আপনার কোনো ছবি বা নাম সার্ভারে আপলোড হয় না।",
+    "related": [
+      "image-to-pdf",
+      "image-compressor",
+      "resize-image",
+      "merge-pdf"
+    ]
   }
 }

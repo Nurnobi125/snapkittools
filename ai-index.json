@@ -2724,6 +2724,128 @@
           "privacy_note": "✳ Processed locally on your device in real-time. Zero server uploads."
         }
       ]
+    },
+    {
+      "id": "snapkit:typing-speed-test",
+      "slug": "typing-speed-test",
+      "category": "text",
+      "operation": "utility",
+      "app_tool_id": "typing",
+      "purpose": "Measure your real typing speed in words per minute (WPM), accuracy percentage, and error count—right inside your browser. Switch between English, Numbers & Symbols, Code, and Bangla (বাংলা).",
+      "important_details": "The timer begins automatically on your first keystroke and tracks live WPM (every 5 correct characters counts as one word), accuracy, errors, and your personal best stored locally in your browser.",
+      "additional_details": "Standard WPM counts every 5 correctly typed characters (including spaces) as one word. This tool updates live as you type so you can instantly spot slow keys or accuracy dips.",
+      "steps": [
+        "Choose a mode (English, Numbers & Symbols, Code, or Bangla) and a duration (15s, 30s, 60s, or 120s).",
+        "Click the typing box or input bar and start typing the highlighted passage.",
+        "Review your WPM, CPM, accuracy percentage, and error count when time ends, then copy your result or click Restart."
+      ],
+      "common_questions": [
+        [
+          "Is this typing speed test free with no sign-up?",
+          "Yes. It is completely free, needs no account, and runs locally in your browser."
+        ]
+      ],
+      "page_specific_questions": [
+        [
+          "How is WPM calculated in this typing test?",
+          "WPM uses the standard formula: (correct characters ÷ 5) ÷ elapsed minutes. CPM tracks total correct characters per minute."
+        ],
+        [
+          "Does it support Bangla (বাংলা) typing speed tests?",
+          "Yes. Select the \"বাংলা (Bangla)\" mode and type using your Unicode Bangla keyboard (such as Avro or Bijoy Unicode)."
+        ],
+        [
+          "What is a good typing speed for jobs and freelancing?",
+          "Most office and administrative roles look for 40–55 WPM with 95% or higher accuracy. Professional typists and writers often type 65–90+ WPM."
+        ],
+        [
+          "Is my personal best score saved?",
+          "Yes, locally inside your browser for each mode and duration. Clearing browser site data will reset it."
+        ],
+        [
+          "Can I reset the test quickly without a mouse?",
+          "Yes. Press the Escape (Esc) key while typing to reset the passage and timer instantly."
+        ]
+      ],
+      "limitations": "For Bangla typing, make sure your keyboard layout/IME (such as Avro or Bijoy Unicode) is active before starting. Press Esc anytime to quickly reset the current test.",
+      "related_tool_ids": [
+        "snapkit:word-counter",
+        "snapkit:character-counter",
+        "snapkit:essay-word-counter",
+        "snapkit:text-compare"
+      ],
+      "pages": [
+        {
+          "language": "en",
+          "url": "https://snapkittools.online/tools/typing-speed-test/",
+          "title": "Typing Speed Test Online Free – WPM, Accuracy & Bangla | SnapKit",
+          "description": "Test your keyboard typing speed (WPM), accuracy, and CPM online for free. Practice English, numbers, code, and Bangla typing with zero sign-up.",
+          "heading": "Keyboard Typing Speed Test (WPM)",
+          "summary": "Measure your real typing speed in words per minute (WPM), accuracy percentage, and error count—right inside your browser. Switch between English, Numbers & Symbols, Code, and Bangla (বাংলা).",
+          "privacy_note": "✳ Runs 100% in your browser. Your keystrokes and personal best stay local on your device."
+        }
+      ]
+    },
+    {
+      "id": "snapkit:certificate-generator",
+      "slug": "certificate-generator",
+      "category": "image",
+      "operation": "utility",
+      "app_tool_id": "certificate",
+      "purpose": "Design printable certificates of achievement, participation, or completion directly in your browser. Customize names, titles, colors, dates, logos, and signatures with live high-resolution preview.",
+      "important_details": "Every certificate renders locally on a crisp 1600×1131 px HTML5 Canvas (A4 Landscape ratio) with no watermark and no sign-up. Export instantly as PNG or open Print / Save as PDF.",
+      "additional_details": "Ideal for workshops, schools, coaching centers, online courses, internships, employee recognition, competitions, and volunteer awards.",
+      "steps": [
+        "Pick a template style (Classic Gold, Modern Minimal, Emerald Corporate, or Academic Crest) and an accent color.",
+        "Fill in your organization name, certificate title, recipient name, achievement text, date, and signatory details (plus optional logo or signature image).",
+        "Click Download PNG for a high-resolution image or Print / Save as PDF to export an A4 landscape PDF."
+      ],
+      "common_questions": [
+        [
+          "Is there any watermark on the downloaded certificate?",
+          "No. Every certificate downloads cleanly at 1600×1131 px with zero SnapKit watermark and no account required."
+        ]
+      ],
+      "page_specific_questions": [
+        [
+          "Can I download certificates without a watermark?",
+          "Yes. Both the 1600×1131 px PNG download and the Print / Save as PDF export are completely watermark-free."
+        ],
+        [
+          "Can I upload my own organization logo and signature?",
+          "Yes. Use the local Logo and Signature upload fields. Transparent PNG files blend most cleanly onto the canvas."
+        ],
+        [
+          "Can I add two signatures to one certificate?",
+          "Yes. Enter a name in the \"2nd Signatory (optional)\" field and both signatures appear side-by-side, with the issue date moved neatly to the bottom line."
+        ],
+        [
+          "Are recipient names or signature images uploaded to a server?",
+          "No. The certificate is drawn directly in your browser using HTML5 Canvas. Nothing leaves your device."
+        ],
+        [
+          "What paper size is the exported certificate?",
+          "The canvas uses a 1600×1131 px ratio matching standard A4 landscape proportions, crisp for both digital sharing and printing."
+        ]
+      ],
+      "limitations": "If the Print / Save as PDF window does not open, your browser pop-up blocker may be active. Allow pop-ups for this site or use Download PNG and print the image directly.",
+      "related_tool_ids": [
+        "snapkit:image-to-pdf",
+        "snapkit:image-compressor",
+        "snapkit:resize-image",
+        "snapkit:merge-pdf"
+      ],
+      "pages": [
+        {
+          "language": "en",
+          "url": "https://snapkittools.online/tools/certificate-generator/",
+          "title": "Free Certificate Generator Online – Download PNG & PDF | SnapKit",
+          "description": "Create and download professional certificates online for free. Choose 4 templates, add logo and signature, and export high-res PNG or PDF with no watermark.",
+          "heading": "Free Certificate Generator Online",
+          "summary": "Design printable certificates of achievement, participation, or completion directly in your browser. Customize names, titles, colors, dates, logos, and signatures with live high-resolution preview.",
+          "privacy_note": "✳ Generated directly on your device canvas. Names, logos, and signatures are never uploaded."
+        }
+      ]
     }
   ]
 }

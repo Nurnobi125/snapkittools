@@ -138,5 +138,7 @@ Browser capability, memory এবং input file-এর ধরন ফলকে �
 - **remove-image-metadata** (image): Remove Image Metadata Online Free – Strip EXIF from Photos | SnapKit. Remove EXIF, GPS location, and camera metadata from photos online. Free, safe, and private in your browser – no upload required. https://snapkittools.online/tools/remove-image-metadata/
 - **color-palette** (image): Image Color Palette Generator – Extract Dominant Hex Colors | SnapKit. Extract 5 dominant colors and HEX codes from any picture online. Free, instant, and private color palette picker. https://snapkittools.online/tools/color-palette/
 - **social-preview** (utility): Social Media Link Preview Simulator – OpenGraph & Twitter Card Preview | SnapKit. Preview how your website link, title, and description look when shared on Facebook, Twitter, WhatsApp, and LinkedIn. https://snapkittools.online/tools/social-preview/
+- **typing-speed-test** (text): Typing Speed Test Online Free – WPM, Accuracy & Bangla | SnapKit. Test your keyboard typing speed (WPM), accuracy, and CPM online for free. Practice English, numbers, code, and Bangla typing with zero sign-up. https://snapkittools.online/tools/typing-speed-test/
+- **certificate-generator** (image): Free Certificate Generator Online – Download PNG & PDF | SnapKit. Create and download professional certificates online for free. Choose 4 templates, add logo and signature, and export high-res PNG or PDF with no watermark. https://snapkittools.online/tools/certificate-generator/
 
 <!-- END GENERATED TOOL INDEX -->

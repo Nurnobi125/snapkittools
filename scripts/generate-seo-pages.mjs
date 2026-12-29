@@ -95,7 +95,13 @@ for (const route of routes) {
   let toolMountHtml = '';
   let toolScriptHtml = '';
 
-  if (route.mode) {
+  if (route.tool === 'typing') {
+    toolMountHtml = `<div data-tool-typing></div>\n<p class="privacy">✳ Runs 100% in your browser. Your keystrokes and personal best stay local on your device.</p>`;
+    toolScriptHtml = '<script src="../../typing-tool.js" defer></script>';
+  } else if (route.tool === 'certificate') {
+    toolMountHtml = `<div data-tool-certificate></div>\n<p class="privacy">✳ Generated directly on your device canvas. Names, logos, and signatures are never uploaded.</p>`;
+    toolScriptHtml = '<script src="../../certificate-tool.js" defer></script>';
+  } else if (route.mode) {
     toolMountHtml = `<div data-tool-converter data-mode="${esc(route.mode)}"></div>\n<p class="privacy">✳ Processed locally on your device in real-time. Zero server uploads.</p>`;
     toolScriptHtml = '<script src="../../converter-tool.js" defer></script>';
   } else if (route.inline) {

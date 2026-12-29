@@ -1099,5 +1099,47 @@
     "category": "FREE ONLINE DEVELOPER TOOL",
     "faq": "Does this send requests to any server?",
     "faqAnswer": "No. The preview simulator updates entirely in real-time inside your browser tab."
+  },
+  {
+    "slug": "typing-speed-test",
+    "kind": "utility",
+    "tool": "typing",
+    "group": "text",
+    "heading": "Keyboard Typing Speed Test (WPM)",
+    "title": "Typing Speed Test Online Free – WPM, Accuracy & Bangla | SnapKit",
+    "description": "Test your keyboard typing speed (WPM), accuracy, and CPM online for free. Practice English, numbers, code, and Bangla typing with zero sign-up.",
+    "intro": "Measure your real typing speed in words per minute (WPM), accuracy percentage, and error count—right inside your browser. Switch between English, Numbers & Symbols, Code, and Bangla (বাংলা).",
+    "detail": "The timer begins automatically on your first keystroke and tracks live WPM (every 5 correct characters counts as one word), accuracy, errors, and your personal best stored locally in your browser.",
+    "howTitle": "How to take the typing speed test",
+    "steps": [
+      "Choose a mode (English, Numbers & Symbols, Code, or Bangla) and a duration (15s, 30s, 60s, or 120s).",
+      "Click the typing box or input bar and start typing the highlighted passage.",
+      "Review your WPM, CPM, accuracy percentage, and error count when time ends, then copy your result or click Restart."
+    ],
+    "category": "FREE ONLINE TYPING TOOL",
+    "faq": "Is this typing speed test free with no sign-up?",
+    "faqAnswer": "Yes. It is completely free, needs no account, and runs locally in your browser.",
+    "whyA": "For Bangla typing, make sure your keyboard layout/IME (such as Avro or Bijoy Unicode) is active before starting. Press Esc anytime to quickly reset the current test."
+  },
+  {
+    "slug": "certificate-generator",
+    "kind": "utility",
+    "tool": "certificate",
+    "group": "image",
+    "heading": "Free Certificate Generator Online",
+    "title": "Free Certificate Generator Online – Download PNG & PDF | SnapKit",
+    "description": "Create and download professional certificates online for free. Choose 4 templates, add logo and signature, and export high-res PNG or PDF with no watermark.",
+    "intro": "Design printable certificates of achievement, participation, or completion directly in your browser. Customize names, titles, colors, dates, logos, and signatures with live high-resolution preview.",
+    "detail": "Every certificate renders locally on a crisp 1600×1131 px HTML5 Canvas (A4 Landscape ratio) with no watermark and no sign-up. Export instantly as PNG or open Print / Save as PDF.",
+    "howTitle": "How to create a certificate online",
+    "steps": [
+      "Pick a template style (Classic Gold, Modern Minimal, Emerald Corporate, or Academic Crest) and an accent color.",
+      "Fill in your organization name, certificate title, recipient name, achievement text, date, and signatory details (plus optional logo or signature image).",
+      "Click Download PNG for a high-resolution image or Print / Save as PDF to export an A4 landscape PDF."
+    ],
+    "category": "FREE ONLINE DESIGN TOOL",
+    "faq": "Is there any watermark on the downloaded certificate?",
+    "faqAnswer": "No. Every certificate downloads cleanly at 1600×1131 px with zero SnapKit watermark and no account required.",
+    "whyA": "If the Print / Save as PDF window does not open, your browser pop-up blocker may be active. Allow pop-ups for this site or use Download PNG and print the image directly."
   }
 ]
